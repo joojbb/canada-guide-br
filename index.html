@@ -11,7 +11,10 @@
 <meta property="og:title" content="Canada Guide BR: um guia para cada etapa">
 <meta property="og:description" content="Ainda no Brasil? O mapa dos caminhos oficiais. Já tem visto? Os primeiros meses na ordem certa. Em português, com fonte oficial.">
 <meta property="og:image" content="https://joojbb.github.io/canada-guide-br/img/og.jpg">
-<meta property="og:url" content="https://joojbb.github.io/canada-guide-br/">
+<meta property="og:url" content="https://joojbb.github.io/canada-guide-br/"><meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://joojbb.github.io/canada-guide-br/img/og.jpg">
 <link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 720w, img/hero-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
 <link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -241,8 +244,8 @@ footer p{max-width:80ch;margin-top:8px}
 footer b{color:#fff}
 
 /* mobile buy bar */
-.buybar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--paper);border-top:1px solid var(--mist);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;gap:12px;align-items:center;box-shadow:0 -8px 24px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
-.buybar.show{transform:none}
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--paper);border-top:1px solid var(--mist);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;gap:12px;align-items:center;box-shadow:0 -8px 24px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s;visibility:hidden}
+.buybar.show{transform:none;visibility:visible}
 .buybar .bb-t{flex:1;font-size:.92rem;line-height:1.25}
 .buybar .bb-t b{display:block;font-family:"Bricolage";font-size:1.02rem}
 .buybar .btn{padding:12px 16px;min-height:48px;font-size:1rem}
