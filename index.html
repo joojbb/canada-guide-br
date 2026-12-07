@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Canada Guide BR: do Brasil aos primeiros meses no Canadá</title>
+<meta name="description" content="Dois guias em português, um para cada etapa: o mapa dos caminhos oficiais para quem está no Brasil e os primeiros meses para quem já tem visto. R$50 cada, pela Kiwify.">
+<meta name="theme-color" content="#123B2E">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Canada Guide BR: um guia para cada etapa">
+<meta property="og:description" content="Ainda no Brasil? O mapa dos caminhos oficiais. Já tem visto? Os primeiros meses na ordem certa. Em português, com fonte oficial.">
+<meta property="og:image" content="https://joojbb.github.io/canada-guide-br/img/og.jpg">
+<meta property="og:url" content="https://joojbb.github.io/canada-guide-br/">
+<link rel="preload" as="image" href="img/hero-800.webp" imagesrcset="img/hero-800.webp 720w, img/hero-1280.webp 1280w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"Bricolage";src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Source Sans";src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans";src:url(fonts/source-sans-3-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Source Sans";src:url(fonts/source-sans-3-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{
+  --pine:#123B2E;--pine2:#1C5642;--maple:#C8302B;--maple-d:#A3231F;--gold:#E8B21E;
+  --snow:#F4F6F5;--paper:#FFFFFF;--ink:#14201B;--muted:#4E5D56;--mist:#DCE5E0;
+  --r:14px;--wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{font-family:"Source Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:var(--snow)}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage",system-ui,sans-serif;line-height:1.08;letter-spacing:-.015em}
+h1{font-size:clamp(2.2rem,5.6vw,3.9rem);font-weight:800}
+h2{font-size:clamp(1.75rem,3.6vw,2.6rem);font-weight:800}
+h3{font-size:1.3rem;font-weight:600}
+p{max-width:62ch}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.lead{font-size:1.15rem;color:var(--muted);margin-top:14px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--paper);padding:8px 12px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+
+/* header */
+header.top{background:var(--pine);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:var(--wrap);margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Bricolage";font-weight:800;font-size:1.15rem}
+.brand span.mark{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.brand img{width:28px;height:28px}
+nav.links{display:flex;gap:22px;font-size:.98rem}
+nav.links a{text-decoration:none;opacity:.88}
+nav.links a:hover{opacity:1;text-decoration:underline}
+@media(max-width:760px){nav.links{display:none}}
+
+/* hero */
+.hero{position:relative;background:var(--pine);color:#fff;padding:64px 0 0;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-1}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.06);animation:drift 22s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,24,.55) 0%,rgba(10,30,24,.35) 35%,rgba(12,40,31,.92) 82%,#123B2E 100%)}
+.hero h1{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+@media(max-width:900px){.hero-bg::after{background:linear-gradient(180deg,rgba(8,26,20,.72) 0%,rgba(8,26,20,.66) 45%,rgba(12,40,31,.95) 75%,#123B2E 100%)}}
+.photo-credit{position:absolute;right:12px;top:8px;font-size:.72rem;color:rgba(255,255,255,.6)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero h1{max-width:15ch}
+.hero .lead{color:#CFE0D7;max-width:46ch}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:24px 0 48px;font-size:.95rem;color:#CFE0D7}
+.trust b{color:#fff}
+/* route line */
+.route{position:relative;margin:34px 0 0;height:74px;max-width:520px}
+.route svg{width:100%;height:100%;overflow:visible}
+.route .lbl{font-family:"Bricolage";font-weight:600;font-size:13px;fill:#CFE0D7}
+.route .dash{stroke-dasharray:6 7;animation:fly 1.4s linear infinite}
+@keyframes fly{to{stroke-dashoffset:-26}}
+/* stage selector */
+.panel{background:var(--paper);color:var(--ink);border-radius:var(--r) var(--r) 0 0;padding:28px 26px 30px;box-shadow:0 -18px 40px rgba(0,0,0,.18)}
+.panel h2{font-size:1.5rem}
+.panel p.s{color:var(--muted);margin:6px 0 18px;font-size:1rem}
+.stages{display:grid;gap:10px}
+.stage{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:center;padding:14px 16px;border:2px solid var(--mist);border-radius:12px;font-weight:700;transition:border-color .15s,background .15s}
+.stage small{display:block;font-weight:400;color:var(--muted);font-size:.93rem}
+.stage .dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--mist);display:grid;place-items:center;font-family:"Bricolage";font-weight:800;color:var(--pine)}
+.stage:hover{border-color:var(--pine2)}
+.stage:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.stage[aria-pressed="true"]{border-color:var(--pine);background:#EEF4F1}
+.stage[aria-pressed="true"] .dot{background:var(--pine);border-color:var(--pine);color:#fff}
+.answer{margin-top:16px;border-radius:12px;background:var(--snow);padding:16px 18px;display:none}
+.answer.on{display:block;animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.answer strong{font-family:"Bricolage";font-size:1.15rem}
+.answer p{font-size:1rem;color:var(--muted);margin:4px 0 12px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}.trust{margin-bottom:8px}.route{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--maple);color:#fff;text-decoration:none;font-weight:700;font-size:1.05rem;padding:15px 22px;border-radius:12px;min-height:52px;transition:background .15s,transform .15s}
+.btn:hover{background:var(--maple-d)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--pine);border:2px solid var(--pine)}
+.btn.ghost:hover{background:#EEF4F1}
+.btn.full{width:100%}
+.fine{font-size:.9rem;color:var(--muted);margin-top:10px}
+
+/* tickets */
+.tickets{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:36px}
+@media(max-width:900px){.tickets{grid-template-columns:1fr}}
+.ticket{position:relative;background:var(--paper);border-radius:18px;display:grid;grid-template-rows:auto auto 1fr auto;box-shadow:0 1px 0 var(--mist),0 14px 30px rgba(18,59,46,.08);scroll-margin-top:20px}
+.ticket.hl{outline:3px solid var(--gold);outline-offset:4px}
+.t-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:22px 24px 18px;border-radius:18px 18px 0 0;background:var(--pine);color:#fff}
+.t-head .leg{font-family:"Bricolage";font-weight:800;font-size:1.65rem;line-height:1}
+.t-head .leg i{font-style:normal;color:var(--gold);padding:0 6px}
+.t-head .meta{font-size:.9rem;color:#CFE0D7;margin-top:6px}
+.t-head .price{font-family:"Bricolage";font-weight:800;font-size:1.65rem;white-space:nowrap}
+.t-head .price small{display:block;font-family:"Source Sans";font-weight:400;font-size:.8rem;color:#CFE0D7;text-align:right}
+.ticket.two .t-head{background:var(--maple)}
+.ticket.two .t-head .leg i{color:#fff;opacity:.7}
+.ticket.two .t-head .meta,.ticket.two .t-head .price small{color:#FBE1DF}
+.t-title{display:grid;grid-template-columns:1fr auto;gap:16px;padding:22px 24px 4px;align-items:start}
+.t-title h3{font-size:1.55rem;font-weight:800}
+.t-title p{color:var(--muted);margin-top:6px;font-size:1.02rem}
+.book3d{width:104px;perspective:700px;flex:none}
+.book3d .bk{position:relative;width:104px;aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(4deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.ticket:hover .book3d .bk,.ticket.hl .book3d .bk{transform:rotateY(-8deg) rotateX(2deg) translateZ(10px)}
+.bk .f{position:absolute;inset:0;border-radius:2px 5px 5px 2px;overflow:hidden;box-shadow:inset 3px 0 6px rgba(0,0,0,.25);transform:translateZ(8px);background:#fff}
+.bk .f img{width:100%;height:100%;object-fit:cover}
+.bk .pg{position:absolute;top:3px;bottom:3px;right:0;width:16px;background:repeating-linear-gradient(90deg,#f3f1ea 0 1px,#d9d4c6 1px 2px);transform-origin:right center;transform:translateZ(8px) rotateY(-90deg)}
+.bk .sp{position:absolute;top:0;bottom:0;left:0;width:16px;background:var(--pine);transform-origin:left center;transform:translateZ(8px) rotateY(90deg);filter:brightness(.85)}
+.book3d{filter:drop-shadow(10px 14px 12px rgba(0,0,0,.22))}
+.cg-cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:8px;color:#fff;font-family:"Bricolage";font-weight:800;font-size:.8rem;line-height:1.05;background:linear-gradient(180deg,transparent 35%,rgba(160,30,26,.92) 70%)}
+.cg-cover span{font-family:"Source Sans";font-weight:400;font-size:.6rem;margin-top:3px}
+.cover-css{width:92px;aspect-ratio:2/3;border-radius:4px;background:linear-gradient(160deg,#C8302B 0 58%,#123B2E 58%);color:#fff;font-family:"Bricolage";font-weight:800;font-size:.78rem;line-height:1.05;padding:9px 8px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.cover-css span{font-family:"Source Sans";font-weight:400;font-size:.62rem;opacity:.9}
+.t-body{padding:10px 24px 20px}
+.t-body ul{list-style:none;display:grid;gap:9px;margin-top:8px}
+.t-body li{padding-left:26px;position:relative;font-size:1.02rem}
+.t-body li::before{content:"";position:absolute;left:2px;top:.5em;width:12px;height:12px;border-radius:50%;border:3px solid var(--pine2)}
+.ticket.two .t-body li::before{border-color:var(--maple)}
+.t-body .who{margin-top:14px;font-size:.98rem;background:var(--snow);border-radius:10px;padding:10px 12px}
+.perf{position:relative;height:0;border-top:2px dashed var(--mist);margin:0 18px}
+.perf::before,.perf::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--snow)}
+.perf::before{left:-30px}.perf::after{right:-30px}
+.t-foot{padding:20px 24px 24px}
+
+/* postcards */
+.cards-sec{background:var(--pine);color:#fff;overflow:hidden}
+.cards-sec .lead{color:#CFE0D7}
+.deck{display:flex;gap:22px;margin-top:40px;perspective:1200px;padding:10px 4px 30px}
+.pc{flex:1 1 0;min-width:0;margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#0d2a21;transform-style:preserve-3d;transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg)) translateZ(0);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.pc:nth-child(odd){--ry:8deg}.pc:nth-child(even){--ry:-8deg}
+.pc img{width:100%;height:100%;object-fit:cover}
+.pc figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 14px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-size:.95rem;line-height:1.3}
+.pc figcaption b{display:block;font-family:"Bricolage";font-size:1.15rem}
+.pc:hover{box-shadow:0 26px 60px rgba(0,0,0,.45)}
+@media(max-width:900px){.deck{overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -22px 0;padding:10px 22px 30px;-webkit-overflow-scrolling:touch}.pc{flex:0 0 72%;scroll-snap-align:center}}
+.honest{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.18);padding-top:28px;margin-top:10px}
+.honest p{font-family:"Bricolage";font-weight:600;font-size:1.35rem;max-width:34ch;line-height:1.25}
+
+/* finder */
+.finder{background:var(--paper)}
+.finder-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+@media(max-width:900px){.finder-grid{grid-template-columns:1fr;gap:26px}}
+.q-card{border:2px solid var(--mist);border-radius:18px;padding:26px;min-height:330px;display:flex;flex-direction:column}
+.q-prog{display:flex;gap:6px;margin-bottom:18px}
+.q-prog i{flex:1;height:6px;border-radius:3px;background:var(--mist)}
+.q-prog i.done{background:var(--pine2)}
+.q-num{font-size:.95rem;color:var(--muted)}
+.q-text{font-family:"Bricolage";font-weight:600;font-size:1.45rem;line-height:1.2;margin:6px 0 10px}
+.q-hint{color:var(--muted);font-size:1rem}
+.q-btns{display:flex;gap:12px;margin-top:auto;padding-top:22px}
+.q-btns button{flex:1;font:inherit;font-weight:700;font-size:1.08rem;padding:14px;border-radius:12px;cursor:pointer;min-height:52px}
+.yes{background:var(--pine);color:#fff;border:2px solid var(--pine)}
+.yes:hover{background:var(--pine2)}
+.no{background:#fff;color:var(--pine);border:2px solid var(--pine)}
+.no:hover{background:#EEF4F1}
+.res-path{font-family:"Bricolage";font-weight:800;font-size:2rem;color:var(--pine);margin:4px 0 8px}
+.restart{all:unset;cursor:pointer;color:var(--pine);text-decoration:underline;font-size:1rem;margin-top:14px}
+.restart:focus-visible{outline:3px solid var(--gold)}
+.side-notes{display:grid;gap:12px;margin-top:22px}
+.side-notes div{border-left:4px solid var(--gold);padding:4px 0 4px 14px;font-size:1rem;color:var(--muted)}
+.side-notes b{color:var(--ink)}
+
+/* paths strip */
+.paths{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:26px}
+@media(max-width:700px){.paths{grid-template-columns:repeat(2,1fr)}}
+.paths div{background:var(--snow);border-radius:12px;padding:14px;font-weight:700;font-size:1rem}
+.paths div small{display:block;font-weight:400;color:var(--muted);font-size:.88rem}
+.paths div.visit{background:transparent;border:2px dashed var(--mist)}
+
+/* sample page */
+.sample{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:900px){.sample{grid-template-columns:1fr;gap:26px}}
+.page{background:var(--paper);border-radius:6px;padding:30px 30px 0;box-shadow:0 20px 40px rgba(18,59,46,.12);position:relative;overflow:hidden;max-height:470px}
+.page::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:linear-gradient(transparent,#fff)}
+.page .kicker{color:var(--maple);font-weight:700;font-size:.95rem}
+.page h3{font-size:2rem;font-weight:800;margin:2px 0 16px}
+.page h4{font-family:"Bricolage";font-weight:600;font-size:1.05rem;margin:14px 0 6px;color:var(--pine)}
+.page p,.page li{font-size:1rem}
+.page ol{padding-left:20px;display:grid;gap:6px}
+
+/* sources */
+.sources{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.sources span{background:var(--paper);border:1px solid var(--mist);border-radius:999px;padding:6px 13px;font-size:.95rem}
+
+/* not for */
+.notfor{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+@media(max-width:800px){.notfor{grid-template-columns:1fr}}
+.notfor div{border-top:3px solid var(--maple);padding-top:12px;font-size:1.02rem}
+.notfor b{display:block;font-family:"Bricolage";font-size:1.12rem;margin-bottom:4px}
+
+/* author */
+.author{background:var(--pine);color:#fff}
+.author-grid{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center}
+@media(max-width:800px){.author-grid{grid-template-columns:1fr}}
+.author img{border-radius:16px;width:100%;max-width:340px;aspect-ratio:1/1;object-fit:cover}
+.author p{color:#DCE9E2;margin-top:14px}
+.author .sig{font-family:"Bricolage";font-weight:600;color:#fff;margin-top:18px}
+
+/* guarantee */
+.guar{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;background:var(--paper);border-radius:18px;padding:30px}
+.seal{width:110px;height:110px;border-radius:50%;border:4px solid var(--pine);display:grid;place-items:center;text-align:center;font-family:"Bricolage";font-weight:800;color:var(--pine);line-height:1}
+.seal b{font-size:2.4rem;display:block}
+@media(max-width:600px){.guar{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--mist);padding:6px 0}
+summary{cursor:pointer;list-style:none;font-weight:700;font-size:1.1rem;padding:14px 34px 14px 0;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:8px;font-family:"Bricolage";font-size:1.6rem;color:var(--pine)}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 16px;color:var(--muted)}
+
+/* final */
+.final{text-align:center}
+.final p{margin:12px auto 0}
+.final .twobtn{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:26px}
+footer{background:var(--ink);color:#B9C6C0;font-size:.92rem;padding:36px 0 110px}
+footer p{max-width:80ch;margin-top:8px}
+footer b{color:#fff}
+
+/* mobile buy bar */
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--paper);border-top:1px solid var(--mist);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:none;gap:12px;align-items:center;box-shadow:0 -8px 24px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .25s}
+.buybar.show{transform:none}
+.buybar .bb-t{flex:1;font-size:.92rem;line-height:1.25}
+.buybar .bb-t b{display:block;font-family:"Bricolage";font-size:1.02rem}
+.buybar .btn{padding:12px 16px;min-height:48px;font-size:1rem}
+@media(max-width:760px){.buybar{display:flex}}
+</style>
+</head>
+<body>
+<a class="skip" href="#guias">Pular para os guias</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#"><span class="mark"><img src="img/logo.webp" alt="" width="28" height="28"></span>Canada Guide BR</a>
+    <nav class="links" aria-label="Seções">
+      <a href="#guias">Os guias</a>
+      <a href="#caminho">Qual é o seu caminho</a>
+      <a href="#autor">Quem escreveu</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-bg"><img src="img/hero-800.webp" srcset="img/hero-800.webp 720w, img/hero-1280.webp 1280w" sizes="100vw" alt="Lago turquesa entre montanhas nevadas e pinheiros, nas Montanhas Rochosas do Canadá" width="1280" height="960" fetchpriority="high"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="h1">O Canadá que você imagina começa com o passo certo.</h1>
+      <p class="lead">Dois guias em português, um para cada etapa: entender os caminhos oficiais ainda no Brasil e organizar os primeiros meses quando o visto sair. Cada regra com a fonte oficial e a data em que foi conferida.</p>
+      <div class="route" aria-hidden="true">
+        <svg viewBox="0 0 520 74">
+          <path class="dash" d="M14 52 C 140 4, 300 4, 506 40" fill="none" stroke="#E8B21E" stroke-width="3"/>
+          <circle cx="14" cy="52" r="8" fill="#E8B21E"/>
+          <circle cx="250" cy="17" r="7" fill="#fff"/>
+          <circle cx="506" cy="40" r="8" fill="#C8302B" stroke="#fff" stroke-width="3"/>
+          <text class="lbl" x="0" y="74">Brasil</text>
+          <text class="lbl" x="222" y="46">visto aprovado</text>
+          <text class="lbl" x="470" y="70">Canadá</text>
+        </svg>
+      </div>
+      <div class="trust">
+        <span><b>R$50</b> cada, pagamento único</span>
+        <span><b>Pix ou cartão</b> pela Kiwify</span>
+        <span><b>7 dias</b> de garantia</span>
+      </div>
+    </div>
+
+    <div class="panel" id="onde">
+      <h2>Onde você está agora?</h2>
+      <p class="s">Toque na sua etapa. A gente mostra o guia certo.</p>
+      <div class="stages" role="group" aria-label="Sua etapa">
+        <button class="stage" type="button" aria-pressed="false" data-stage="1"><span class="dot">1</span><span>Ainda no Brasil<small>O Canadá é minha primeira opção, mas não sei por onde começar.</small></span></button>
+        <button class="stage" type="button" aria-pressed="false" data-stage="2"><span class="dot">2</span><span>Já tenho visto aprovado<small>Estou me preparando para chegar.</small></span></button>
+        <button class="stage" type="button" aria-pressed="false" data-stage="3"><span class="dot">3</span><span>Acabei de chegar<small>Preciso organizar documentos, trabalho e rotina.</small></span></button>
+      </div>
+      <div class="answer" id="answer" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="guias" aria-labelledby="h-guias">
+  <div class="wrap">
+    <h2 id="h-guias">Um guia para cada etapa da viagem</h2>
+    <p class="lead">Não são o mesmo livro em dois tamanhos. São dois livros diferentes, para dois momentos diferentes.</p>
+
+    <div class="tickets">
+      <article class="ticket one" id="t1" aria-labelledby="t1h">
+        <div class="t-head">
+          <div><div class="leg">BR<i>→</i>?</div><div class="meta">Etapa 1 · antes do visto</div></div>
+          <div class="price">R$50<small>pagamento único</small></div>
+        </div>
+        <div class="t-title">
+          <div>
+            <h3 id="t1h">Primeiro Passo</h3>
+            <p>O mapa antes de você pagar um advogado ou agência. Os caminhos oficiais para ir ao Canadá, em português simples.</p>
+          </div>
+          <div class="book3d" aria-hidden="true"><div class="bk"><div class="sp"></div><div class="pg"></div><div class="f"><img src="img/capa-primeiro-passo.webp" alt="" width="104" height="156" loading="lazy"></div></div></div>
+        </div>
+        <div class="t-body">
+          <ul>
+            <li>7 caminhos de imigração e a visita (que não é imigração)</li>
+            <li>Perguntas de sim ou não que mostram por qual página começar</li>
+            <li>Passo a passo de cada caminho: o que pedem, quanto custa, cuidados</li>
+            <li>Taxas oficiais do governo canadense conferidas em 04/12/2026</li>
+            <li>Como saber se o consultor é de verdade antes de pagar</li>
+            <li>Documentos do lado brasileiro e linha do tempo de 12 a 24 meses</li>
+            <li>Bônus: checklist e 3 trilhas (decidir, preparar, aplicar), glossário e links oficiais</li>
+          </ul>
+          <p class="who"><b>Para você se</b> mora no Brasil e quer entender as opções antes de gastar com alguém.</p>
+        </div>
+        <div class="perf" aria-hidden="true"></div>
+        <div class="t-foot">
+          <a class="btn full" href="https://pay.kiwify.com.br/kF0pAm8" rel="noopener">Quero o Primeiro Passo · R$50</a>
+          <p class="fine">Ebook em PDF, 24 seções curtas. Entrega imediata pela Kiwify.</p>
+        </div>
+      </article>
+
+      <article class="ticket two" id="t2" aria-labelledby="t2h">
+        <div class="t-head">
+          <div><div class="leg">BR<i>→</i>CA</div><div class="meta">Etapa 2 · visto aprovado</div></div>
+          <div class="price">R$50<small>pagamento único</small></div>
+        </div>
+        <div class="t-title">
+          <div>
+            <h3 id="t2h">Canada Guide BR</h3>
+            <p>Os primeiros meses no Canadá na ordem certa: documentos, primeiro emprego e as regras do dia a dia que custam caro.</p>
+          </div>
+          <div class="book3d" aria-hidden="true"><div class="bk"><div class="sp" style="background:var(--maple)"></div><div class="pg"></div><div class="f"><img src="img/capa-cgbr.webp" alt="" width="104" height="156" loading="lazy"><div class="cg-cover">Canada Guide BR<span>os primeiros meses</span></div></div></div></div>
+        </div>
+        <div class="t-body">
+          <ul>
+            <li>Documentos sem se perder no conselho alheio</li>
+            <li>O SIN e a base administrativa</li>
+            <li>A espera pela cobertura de saúde (MSP) também entra no plano</li>
+            <li>No primeiro trabalho, como ler o contracheque</li>
+            <li>Noventa dias ao volante: a troca da carteira de motorista</li>
+            <li>Quando a rotina muda, revise seus registros</li>
+            <li>Bônus: checklist dos primeiros 90 dias e planilha de renda, crédito e mudanças</li>
+          </ul>
+          <p class="who"><b>Para você se</b> já tem visto e vai chegar, ou acabou de chegar. Exemplos da Colúmbia Britânica.</p>
+        </div>
+        <div class="perf" aria-hidden="true"></div>
+        <div class="t-foot">
+          <a class="btn full" href="https://pay.kiwify.com.br/z34DtuM" rel="noopener">Quero o Canada Guide BR · R$50</a>
+          <p class="fine">6 capítulos + 2 bônus. Fontes conferidas em 23/11/2026.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cards-sec" aria-labelledby="h-cards">
+  <div class="wrap">
+    <h2 id="h-cards">Por que tanta gente sonha com o Canadá</h2>
+    <p class="lead">Mar e montanha na mesma cidade, quatro estações de verdade, rua segura para andar à noite. É isso que faz a gente querer ir. E é por isso que vale ir do jeito certo.</p>
+    <div class="deck" id="deck">
+      <figure class="pc"><img src="img/vancouver.webp" alt="Prédios de Vancouver refletidos na água do porto" width="560" height="700" loading="lazy"><figcaption><b>Vancouver, BC</b>Mar e montanha na mesma janela.</figcaption></figure>
+      <figure class="pc"><img src="img/toronto.webp" alt="Silhueta de Toronto e a CN Tower no pôr do sol, vista do lago Ontário" width="560" height="700" loading="lazy"><figcaption><b>Toronto, ON</b>A maior cidade do país, com gente do mundo inteiro.</figcaption></figure>
+      <figure class="pc"><img src="img/quebec.webp" alt="Castelo Frontenac e casas antigas da cidade de Québec com neve" width="560" height="700" loading="lazy"><figcaption><b>Cidade de Québec, QC</b>Francês, história e inverno de cartão-postal.</figcaption></figure>
+      <figure class="pc"><img src="img/outono.webp" alt="Caminho coberto de folhas laranja de bordo no outono" width="480" height="600" loading="lazy"><figcaption><b>Outono</b>Quando as folhas de bordo ficam vermelhas.</figcaption></figure>
+      <figure class="pc"><img src="img/canoa.webp" alt="Pessoas remando de canoa num lago turquesa nas Montanhas Rochosas" width="560" height="700" loading="lazy"><figcaption><b>Montanhas Rochosas, AB</b>O fim de semana que vira lembrança.</figcaption></figure>
+    </div>
+    <div class="honest">
+      <p>O sonho é bonito. O caminho tem regra. Os guias existem para você seguir a regra sem medo.</p>
+      <a class="btn" href="#guias">Ver os dois guias</a>
+    </div>
+  </div>
+</section>
+
+<section class="finder" id="caminho" aria-labelledby="h-cam">
+  <div class="wrap finder-grid">
+    <div>
+      <h2 id="h-cam">Ainda no Brasil? Descubra por qual caminho começar.</h2>
+      <p class="lead">Seis perguntas de sim ou não, do jeito que estão no Primeiro Passo. Parou no primeiro sim? É por ali que você começa a ler.</p>
+      <div class="paths" aria-label="Os caminhos do mapa">
+        <div>Express Entry<small>trabalhadores qualificados</small></div>
+        <div>Províncias<small>PNP</small></div>
+        <div>Quebec<small>em francês</small></div>
+        <div>Trabalho<small>permissão de trabalho</small></div>
+        <div>Estudo<small>estudar e depois trabalhar</small></div>
+        <div>Família<small>cônjuge, pais, filhos</small></div>
+        <div>Humanitário<small>e refúgio</small></div>
+        <div class="visit">Visita<small>não é imigração</small></div>
+      </div>
+    </div>
+    <div>
+      <div class="q-card" id="quiz" aria-live="polite"></div>
+      <div class="side-notes">
+        <div><b>Visita não é caminho de imigração.</b> A visita termina e você precisa sair. Serve para conhecer o país antes de decidir.</div>
+        <div><b>Refúgio é só para quem precisa de proteção.</b> Não é atalho para imigrar.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-sample">
+  <div class="wrap sample">
+    <div>
+      <h2 id="h-sample">Veja uma página por dentro</h2>
+      <p class="lead">Todo caminho do Primeiro Passo segue o mesmo formato: uma frase que resume, o passo a passo, o que pedem, quanto custa com a data, os cuidados e o que fazer esta semana.</p>
+      <p class="lead">Este é o começo do Caminho 4, Trabalho, como está no livro.</p>
+    </div>
+    <div class="page" aria-label="Amostra do Caminho 4, Trabalho">
+      <div class="kicker">Caminho 4</div>
+      <h3>Trabalho</h3>
+      <h4>Em uma frase</h4>
+      <p>A autorização para trabalhar sob condições é a permissão de trabalho; visto e eTA tratam da entrada.</p>
+      <h4>O caminho passo a passo</h4>
+      <ol>
+        <li>Use a ferramenta oficial do IRCC, órgão canadense de imigração, para encontrar sua opção.</li>
+        <li>Permissão específica de empregador exige oferta; confirme se a LMIA é necessária.</li>
+        <li>No livro continuam os passos, o que pedem, quanto custa (com a data), os cuidados e o que fazer esta semana.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-fontes" style="padding-top:0">
+  <div class="wrap">
+    <h2 id="h-fontes">De onde vem cada regra</h2>
+    <p class="lead">Nada de “ouvi dizer no grupo”. Cada regra dos dois guias aponta para o site oficial, com a data em que foi conferida.</p>
+    <div class="sources">
+      <span>IRCC (canada.ca)</span><span>Registro do CICC (RCIC)</span><span>Canada.ca: SIN</span><span>Gov. BC: MSP</span><span>CRA</span><span>WorkSafeBC</span><span>BC Employment Standards</span><span>ICBC</span><span>RCMP</span><span>FCAC</span>
+    </div>
+    <p class="fine">Primeiro Passo: taxas e status conferidos em 04/12/2026. Canada Guide BR: fontes conferidas em 23/11/2026. Regras mudam: confira sempre o site oficial no dia em que for agir.</p>
+
+    <h2 style="margin-top:64px">Para quem nenhum dos dois serve</h2>
+    <div class="notfor">
+      <div><b>Quem quer garantia</b>de visto, emprego ou residência. Ninguém honesto promete isso.</div>
+      <div><b>Quem já tem processo aberto</b>e precisa de orientação no próprio caso. Aí o certo é um consultor regulamentado (RCIC) ou advogado.</div>
+      <div><b>Quem procura atalho</b>ou jeitinho. Os guias só mostram caminhos oficiais.</div>
+    </div>
+  </div>
+</section>
+
+<section class="author" id="autor" aria-labelledby="h-autor">
+  <div class="wrap author-grid">
+    <img src="img/neto-epi.webp" alt="Neto, de capacete e colete refletivo, numa obra na Colúmbia Britânica" width="340" height="340" loading="lazy">
+    <div>
+      <h2 id="h-autor">Quem escreveu</h2>
+      <p>Sou o Neto, de Caruaru (PE). Moro no Canadá desde a adolescência e trabalho na construção, na Colúmbia Britânica.</p>
+      <p>Não sou advogado nem consultor de imigração. O que fiz foi juntar, em português simples, o que o governo canadense publica, com o link de cada fonte, e o que aprendi vivendo aqui: o que fazer primeiro, o que deixar para depois e os erros que custam caro.</p>
+      <p class="sig">Neto, Canada Guide BR</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="h-gar">
+  <div class="wrap">
+    <div class="guar">
+      <div class="seal" aria-hidden="true"><div><b>7</b>dias</div></div>
+      <div>
+        <h2 id="h-gar" style="font-size:1.8rem">Garantia de 7 dias, nos dois guias</h2>
+        <p class="lead" style="margin-top:8px">Comprou, leu e achou que não ajudou? Peça o reembolso total em até 7 dias da compra, pela própria Kiwify. Sem precisar explicar o motivo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="perguntas" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap faq">
+    <h2 id="h-faq">Perguntas</h2>
+    <div style="margin-top:18px">
+      <details><summary>Qual guia eu compro?</summary><p>Se você ainda está no Brasil e não sabe qual caminho seguir, o Primeiro Passo. Se já tem visto aprovado ou acabou de chegar, o Canada Guide BR. Na dúvida, use o “Onde você está agora?” lá em cima.</p></details>
+      <details><summary>Posso comprar os dois?</summary><p>Pode. São compras separadas, R$50 cada. Faz sentido para quem está decidindo agora e quer ter o segundo pronto para quando o visto sair.</p></details>
+      <details><summary>Preciso de advogado?</summary><p>Não é obrigatório. Quem cobrar para representar você precisa ser consultor registrado (RCIC) ou advogado. O Primeiro Passo mostra como conferir.</p></details>
+      <details><summary>Posso ir como turista e ficar?</summary><p>Não. A visita termina e você precisa sair.</p></details>
+      <details><summary>Inglês é obrigatório?</summary><p>Depende do caminho. O Primeiro Passo tem um quadro com os testes de idioma aceitos.</p></details>
+      <details><summary>Quanto preciso juntar?</summary><p>Não existe um valor único. O Primeiro Passo soma as taxas oficiais de cada caminho, com a data. Passagem, moradia e custo de vida não estão incluídos.</p></details>
+      <details><summary>O Canada Guide BR serve fora da Colúmbia Britânica?</summary><p>Os passos federais, como o SIN, valem no Canadá todo. Saúde, carteira de motorista e regras de trabalho mudam de província para província; os exemplos do guia são da Colúmbia Britânica.</p></details>
+      <details><summary>Como recebo?</summary><p>Logo depois do pagamento, a Kiwify manda o acesso por e-mail. O guia é um ebook em PDF que você lê no celular ou no computador.</p></details>
+      <details><summary>Posso pagar com Pix?</summary><p>Sim, Pix ou cartão no checkout da Kiwify.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="h-final" style="padding-top:20px">
+  <div class="wrap">
+    <h2 id="h-final">Escolha a sua etapa e comece hoje.</h2>
+    <p class="lead">Informação clara antes de gastar com quem promete demais.</p>
+    <div class="twobtn">
+      <a class="btn ghost" href="https://pay.kiwify.com.br/kF0pAm8" rel="noopener">Primeiro Passo · R$50</a>
+      <a class="btn" href="https://pay.kiwify.com.br/z34DtuM" rel="noopener">Canada Guide BR · R$50</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Canada Guide BR</b></p>
+    <p>Aviso legal: os guias oferecem informação geral. Não são aconselhamento jurídico nem de imigração. Não prometem visto, emprego, residência permanente nem prazo. Programas e taxas podem mudar. Confira as regras atuais nos sites oficiais do governo do Canadá antes de decidir. Para orientação sobre o seu caso, procure um consultor canadense de imigração regulamentado (RCIC) ou um advogado autorizado.</p>
+    <p>Não somos afiliados ao IRCC nem ao governo do Canadá. Compra e entrega processadas pela Kiwify. Fotos de paisagem: Unsplash.</p>
+  </div>
+</footer>
+
+<div class="buybar" id="buybar" aria-hidden="true">
+  <div class="bb-t" id="bbt"><b>Canada Guide BR</b>R$50 cada guia · 7 dias de garantia</div>
+  <a class="btn" id="bbb" href="#onde">Escolher meu guia</a>
+</div>
+
+<script>
+(function(){
+  var P={
+    1:{name:"Primeiro Passo",url:"https://pay.kiwify.com.br/kF0pAm8",t:"t1",
+       msg:"O mapa dos caminhos oficiais, para você entender as opções antes de pagar alguém."},
+    2:{name:"Canada Guide BR",url:"https://pay.kiwify.com.br/z34DtuM",t:"t2",
+       msg:"Os primeiros meses na ordem certa: documentos, SIN, saúde, primeiro emprego e carteira de motorista."},
+    3:{name:"Canada Guide BR",url:"https://pay.kiwify.com.br/z34DtuM",t:"t2",
+       msg:"Comece pelo checklist dos primeiros 90 dias e pelos capítulos de SIN, saúde e contracheque."}
+  };
+  var ans=document.getElementById('answer'),btns=document.querySelectorAll('.stage');
+  var bbt=document.getElementById('bbt'),bbb=document.getElementById('bbb');
+  function pick(n){
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.stage==n?'true':'false')});
+    var p=P[n];
+    ans.innerHTML='<strong>Seu guia: '+p.name+'</strong><p>'+p.msg+'</p><a class="btn full" href="'+p.url+'" rel="noopener">Quero o '+p.name+' · R$50</a><p class="fine"><a href="#'+p.t+'">Ver o que tem dentro</a></p>';
+    ans.classList.remove('on');void ans.offsetWidth;ans.classList.add('on');
+    document.querySelectorAll('.ticket').forEach(function(t){t.classList.toggle('hl',t.id==p.t)});
+    bbt.innerHTML='<b>'+p.name+'</b>R$50 · garantia de 7 dias';
+    bbb.textContent='Comprar';bbb.href=p.url;
+    try{localStorage.setItem('cgbr-stage',n)}catch(e){}
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.stage)})});
+  try{var s=localStorage.getItem('cgbr-stage');if(P[s])pick(s)}catch(e){}
+
+  // route finder
+  var Q=[
+    {q:"Seu cônjuge, companheiro, pai, mãe ou filho já é cidadão canadense ou residente permanente?",h:"Quem tem família direta no Canadá tem um caminho próprio.",r:"Família",d:"Patrocínio familiar. O guia mostra quem pode patrocinar, o que pedem e quanto custa."},
+    {q:"Você fala francês pelo menos em nível intermediário?",h:"O francês abre portas no Quebec e também conta em outros programas.",r:"Quebec",d:"O Quebec tem seleção própria, em francês. Vale ler também o Express Entry."},
+    {q:"Você já tem oferta de emprego de uma empresa canadense?",h:"Uma oferta de verdade, por escrito, de um empregador no Canadá.",r:"Trabalho",d:"Permissão de trabalho. O guia explica quando a LMIA é necessária e como conferir a oferta."},
+    {q:"Você tem faculdade ou curso técnico, alguns anos de experiência e algum inglês?",h:"É o perfil de trabalhador qualificado.",r:"Express Entry",d:"O sistema federal de pontos. O guia mostra o que mais pesa na pontuação e a ordem das etapas."},
+    {q:"Você aceita morar na província que precisa do seu perfil, mesmo fora das cidades grandes?",h:"Cada província escolhe pessoas para as vagas que faltam lá.",r:"Províncias (PNP)",d:"Programas das províncias. O guia mostra como funcionam e onde olhar as regras de cada uma."},
+    {q:"Você tem dinheiro para estudar lá e pode esperar alguns anos?",h:"Estudar, depois trabalhar, depois tentar a residência.",r:"Estudo",d:"Permissão de estudo. O guia mostra o que pedem, os custos oficiais e os cuidados com escolas."}
+  ];
+  var box=document.getElementById('quiz'),i=0;
+  function prog(k){var s='<div class="q-prog" aria-hidden="true">';for(var j=0;j<Q.length;j++)s+='<i class="'+(j<k?'done':'')+'"></i>';return s+'</div>'}
+  function show(){
+    var x=Q[i];
+    box.innerHTML=prog(i)+'<div class="q-num">Pergunta '+(i+1)+' de '+Q.length+'</div><p class="q-text">'+x.q+'</p><p class="q-hint">'+x.h+'</p><div class="q-btns"><button class="yes" type="button">Sim</button><button class="no" type="button">Não</button></div>';
+    box.querySelector('.yes').onclick=function(){result(x.r,x.d)};
+    box.querySelector('.no').onclick=function(){i++; i<Q.length?show():result(null)};
+  }
+  function result(r,d){
+    var head=r?'<div class="q-num">Comece a ler por</div><div class="res-path">'+r+'</div><p class="q-hint">'+d+'</p>'
+      :'<div class="q-num">Respondeu não para tudo?</div><div class="res-path">Comece pelos pontos</div><p class="q-hint">Melhore o que mais conta: inglês, diploma avaliado e anos de experiência. O guia mostra a linha do tempo de 12 a 24 meses.</p>';
+    box.innerHTML=prog(Q.length)+head+'<p class="fine">A resposta mostra onde começar a leitura. Ela não confirma se você atende aos requisitos.</p><div style="margin-top:auto;padding-top:18px"><a class="btn full" href="https://pay.kiwify.com.br/kF0pAm8" rel="noopener">Quero o Primeiro Passo · R$50</a></div><button class="restart" type="button">Responder de novo</button>';
+    box.querySelector('.restart').onclick=function(){i=0;show();box.querySelector('.yes').focus()};
+  }
+  show();
+
+  // 3D tilt on postcards (desktop, motion allowed)
+  var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches,calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(fine&&!calm){
+    document.querySelectorAll('.pc').forEach(function(c){
+      var raf=0;
+      c.addEventListener('pointermove',function(e){
+        var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+        cancelAnimationFrame(raf);raf=requestAnimationFrame(function(){c.style.transform='rotateY('+(x*18)+'deg) rotateX('+(-y*14)+'deg) translateZ(30px)'});
+      });
+      c.addEventListener('pointerleave',function(){cancelAnimationFrame(raf);c.style.transform=''});
+    });
+  }
+  // mobile bar after hero
+  var bar=document.getElementById('buybar'),hero=document.querySelector('.hero');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){var on=!e[0].isIntersecting;bar.classList.toggle('show',on);bar.setAttribute('aria-hidden',on?'false':'true')}).observe(hero);
+  }
+})();
+</script>
+</body>
+</html>
